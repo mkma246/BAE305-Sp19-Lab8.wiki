@@ -1,4 +1,4 @@
-## Lab 2 - Soldering and Reverse Engineering
+## Lab 8 - Transistors and Transistor Switches
 ***
 ### By Julia Parker and Mollye Malone
 ***
