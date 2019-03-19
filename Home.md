@@ -1,6 +1,6 @@
 ## Lab 8 - Transistors and Transistor Switches
 ***
-### By Julia Parker and Mollye Malone
+### By Julia Parker, Nicholas Henry, and Mollye Malone
 ***
 ## Summary
 
