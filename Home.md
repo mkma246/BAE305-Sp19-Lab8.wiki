@@ -3,12 +3,35 @@
 ### By Julia Parker, Nicholas Henry, and Mollye Malone
 ***
 ## Summary
+The purpose of this lab was to establish control of transistors and switches using control devices. There were five parts to this lab, each with a different circuit design according to the image below. 
+
+
+In ascending order, these were the prominent features of the circuits: a switch LED, a transistor switch LED, a current control LED, a transistor motor, and a current controlled motor. This culminated to the design of an Arduino program which would allow us to control the fan attached to the fifth and final circuit and vary the speed. 
 
 ## Materials
-
+* 270 Ohm, 1 kOhm, and 2.2 kOhm resistors
+* Breadboard
+* Potentiometer (1k)
+* LED
+* Button
+* Power Generator
+* Wires
+* Fan motor, from Minebea
+* SparkFun RedBoard
+ 
 ## Assembly Procedures
+### Circuit 1 - Switch LED
+### Circuit 2 - Transistor Switch LED
+### Circuit 3 - Current Control Transistor LED
+### Circuit 4 - Transistor Switch Motor
+### Circuit 5 - Current Control Transistor LED and Arduino Code
+
+## Test Equipment
+* Fluke Multimeter
+* Computer with Arduino program
 
 ## Test Procedures
+For parts 1-5, measure and record all resistor values and the voltage difference across each component in the circuit. Determine the current through several pieces when necessary.
 
 ## Test Results
 
