@@ -5,6 +5,7 @@
 ## Summary
 The purpose of this lab was to establish control of transistors and switches using control devices. There were five parts to this lab, each with a different circuit design according to the image below. 
 
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/IMG_2804.JPG?raw=true)
 
 In ascending order, these were the prominent features of the circuits: a switch LED, a transistor switch LED, a current control LED, a transistor motor, and a current controlled motor. This culminated to the design of an Arduino program which would allow us to control the fan attached to the fifth and final circuit and vary the speed. 
 
