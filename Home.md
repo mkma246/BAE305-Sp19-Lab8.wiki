@@ -24,10 +24,10 @@ In ascending order, these were the prominent features of the circuits: a switch 
 Create the following five circuits according to the diagram above. Your circuits should look similar to ours below. 
 
 ### Circuit 1 - Switch LED
-
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/IMG_7975.JPG?raw=true)
 
 ### Circuit 2 - Transistor Switch LED
-
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/IMG_0756.JPG?raw=true)
 
 ### Circuit 3 - Current Control Transistor LED
 
