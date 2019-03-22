@@ -33,12 +33,11 @@ Create the following five circuits according to the diagram above. Your circuits
 
 
 ### Circuit 4 - Transistor Switch Motor
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/IMG_3475.JPG?raw=true)
 
-
-### Circuit 5 - Current Control Transistor LED and Arduino Code
+### Circuit 5 - Current Control Transistor Motor and Arduino Code
 ![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/IMG_0312.JPG?raw=true)
 
-![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/IMG_3475.JPG?raw=true)
 
 ## Test Equipment
 * Fluke Multimeter
