@@ -21,11 +21,24 @@ In ascending order, these were the prominent features of the circuits: a switch 
 * SparkFun RedBoard
  
 ## Assembly Procedures
+Create the following five circuits according to the diagram above. Your circuits should look similar to ours below. 
+
 ### Circuit 1 - Switch LED
+
+
 ### Circuit 2 - Transistor Switch LED
+
+
 ### Circuit 3 - Current Control Transistor LED
+
+
 ### Circuit 4 - Transistor Switch Motor
+
+
 ### Circuit 5 - Current Control Transistor LED and Arduino Code
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/IMG_0312.JPG?raw=true)
+
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/IMG_3475.JPG?raw=true)
 
 ## Test Equipment
 * Fluke Multimeter
