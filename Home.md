@@ -35,5 +35,20 @@ In ascending order, these were the prominent features of the circuits: a switch 
 For parts 1-5, measure and record all resistor values and the voltage difference across each component in the circuit. Determine the current through several pieces when necessary.
 
 ## Test Results
+### Circuit 1 - Switch LED
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/Circuit%201.png?raw=true)
+
+### Circuit 2 - Transistor Switch LED
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/Circuit%202.png?raw=true)
+
+### Circuit 3 - Current Control Transistor LED
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/Circuit%203.png?raw=true)
+
+### Circuit 4 - Transistor Switch Motor
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/Circuit%204.png?raw=true)
+
+### Circuit 5 - Current Control Transistor LED and Arduino Code
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/Circuit%205.png?raw=true)
+
 
 ## Discussion Questions
