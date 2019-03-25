@@ -63,4 +63,20 @@ For parts 1-5, measure and record all resistor values and the voltage difference
 ![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/Circuit%205.png?raw=true)
 
 
+
 ## Discussion Questions
+**How does the current through the button compare between circuits 1 and 2?**
+
+The current through the button on circuit 1 was calculated to be 0.0076 A, while the current through circuit 2 was calculated to be 0.002 A, thus the current through circuit 1 was larger.
+
+**What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? How does your measured VCE compare to the ideal or the maximum listed in the datasheet?**
+
+Our "on" measurement for the VCE (S1) was 0.001V. The maximum voltage available on the datasheet for the LED is 1.2V, while our maximum measured voltage (in the off position) was 3.47V.
+
+**What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare to the circuit that switched the LED?**
+
+
+
+**How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
+
+**How does the gain and saturation voltage vary between the circuit configurations?**
