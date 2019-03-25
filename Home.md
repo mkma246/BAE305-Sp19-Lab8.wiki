@@ -62,7 +62,7 @@ For parts 1-5, measure and record all resistor values and the voltage difference
 ### Circuit 5 - Current Control Transistor LED and Arduino Code
 ![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/Circuit%205.png?raw=true)
 
-
+![](https://github.com/mkma246/BAE305-Sp19-Lab8/blob/master/lab8.png?raw=true)
 
 ## Discussion Questions
 **How does the current through the button compare between circuits 1 and 2?**
