@@ -75,8 +75,6 @@ Our "on" measurement for the VCE (S1) was 0.001V. The maximum voltage available 
 
 **What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare to the circuit that switched the LED?**
 
-
-
 **How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
 
 **How does the gain and saturation voltage vary between the circuit configurations?**
